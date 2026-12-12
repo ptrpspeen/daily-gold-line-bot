@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-12",
+  "time": "09:03",
+  "announcement": 1,
+  "buy": 59800,
+  "sell": 60000,
+  "change": 250,
+  "source_url": "https://classic.goldtraders.or.th/UpdatePriceList.aspx",
+  "fetched_at": "2026-12-12T09:10:30.683263+07:00",
+  "state": "up"
+}
